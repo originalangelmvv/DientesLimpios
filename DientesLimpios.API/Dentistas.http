@@ -1,0 +1,41 @@
+@DientesLimpios.API_HostAddress = http://localhost:5192/api/Dentistas
+
+//Crear Dentista
+###
+POST {{DientesLimpios.API_HostAddress}}
+Content-Type: application/json
+
+{
+  "nombre": "Angel Morales Dentista",
+  "email": "AngelMvDentista@ejemplo.com"
+}
+
+###
+//BUSCAR POR ID
+
+
+GET {{DientesLimpios.API_HostAddress}}/
+Accept: application/json
+
+###
+
+//Lista Dentistas
+GET {{DientesLimpios.API_HostAddress}}?pagina=1&registrosPorPagina=10
+Accept: application/json
+
+
+###
+//Actualizar dentista
+PUT {{DientesLimpios.API_HostAddress}}/019ea8b1-a8e8-7608-ba64-f011222519de
+Content-Type: application/json
+
+{
+  "nombre": "Helena Cantú - Actualizado",
+  "email": "Helena@ejemplo.com"
+}
+
+
+###
+//Eliminar Dentista
+DELETE {{DientesLimpios.API_HostAddress}}/019ea509-17ae-793b-a147-2b0be8f46f78
+Accept: application/json

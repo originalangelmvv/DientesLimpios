@@ -1,0 +1,17 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace DientesLimpios.Aplicacion.CasosDeUso.Dentistas.Consultas.ObtenerListadoDentistas
+{
+    public class FiltroDentistaDTO
+    {
+        public int Pagina { get; set; } = 1;
+        public int RegistrosPorPagina { get; set; } = 10;
+
+        public string? Nombre { set; get; }
+        public string? Email { set; get; }
+    }
+}

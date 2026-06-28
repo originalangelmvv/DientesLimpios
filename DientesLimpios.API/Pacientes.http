@@ -1,0 +1,36 @@
+@DientesLimpios.API_HostAddress = http://localhost:5192/api/pacientes
+
+GET {{D76. Actualizar Paciente
+Miniatura de la clase
+0:10 / 4:51
+ientesLimpios.API_HostAddress}}/019EA509-17AE-793B-A147-2B0BE8F46F78
+Accept: application/json
+
+###
+
+GET {{DientesLimpios.API_HostAddress}}?pagina=1&registrosPorPagina=10
+Accept: application/json
+
+###
+POST {{DientesLimpios.API_HostAddress}}
+Content-Type: application/json
+
+{
+  "nombre": "Angel Morales Email",
+  "email": "originalangelmvv@gmail.com"
+}
+
+###
+PUT {{DientesLimpios.API_HostAddress}}/019ea8b1-a8e8-7608-ba64-f011222519de
+Content-Type: application/json
+
+{
+  "nombre": "Helena Cantú - Actualizado",
+  "email": "Helena@ejemplo.com"
+}
+
+
+###
+
+DELETE {{DientesLimpios.API_HostAddress}}/019ea509-17ae-793b-a147-2b0be8f46f78
+Accept: application/json
